@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="641" viewBox="0 0 1500 641"><title>Proposed private inventory path</title><desc>Target design only. Charlotte connects to the AWS virtual private gateway over IPsec. A later branch uses its own tunnel to Charlotte. HTTPS terminates on a private EC2 instance.</desc>
+<rect x="0" y="0" width="1500" height="641" fill="#FFFFFF" rx="0" stroke="none" stroke-width="1"/>
+<text x="49" y="49" text-anchor="start" fill="#A44914" font-family="Inter, Arial, sans-serif" font-weight="700" font-size="19" letter-spacing="2">TARGET DESIGN     /     PLANNED</text>
+<text x="1450" y="49" text-anchor="end" fill="#405B76" font-family="Inter, Arial, sans-serif" font-weight="600" font-size="17" letter-spacing="1.5">LOGICAL PATH    ·    UNDERLAY OMITTED</text>
+<text x="47" y="112" text-anchor="start" fill="#102947" font-family="Inter, Arial, sans-serif" font-weight="700" font-size="51" letter-spacing="-1.7">One stock lookup from two offices</text>
+<rect x="46" y="151" width="697" height="270" fill="#F1F6FC" rx="16" stroke="none" stroke-width="1"/>
+<rect x="757" y="151" width="697" height="270" fill="#EFF3FB" rx="16" stroke="none" stroke-width="1"/>
+<text x="76" y="194" text-anchor="start" fill="#1058C6" font-family="Inter, Arial, sans-serif" font-weight="700" font-size="19" letter-spacing="1.5">ENTERPRISE</text>
+<text x="787" y="194" text-anchor="start" fill="#1058C6" font-family="Inter, Arial, sans-serif" font-weight="700" font-size="19" letter-spacing="1.5">PRIVATE AWS NETWORK</text>
+<path d="M162,279 L553,279" fill="none" stroke="#1058C6" stroke-width="3" stroke-dasharray="9 7"/>
+<text x="357.5" y="254" text-anchor="middle" fill="#405B76" font-family="Inter, Arial, sans-serif" font-weight="600" font-size="21" letter-spacing="0">Branch IPsec</text>
+<path d="M553,279 L946,279" fill="none" stroke="#1058C6" stroke-width="3" stroke-dasharray="9 7"/>
+<text x="749.5" y="254" text-anchor="middle" fill="#405B76" font-family="Inter, Arial, sans-serif" font-weight="600" font-size="21" letter-spacing="0">IPsec + BGP</text>
+<path d="M946,279 L1338,279" fill="none" stroke="#1058C6" stroke-width="3" stroke-dasharray="9 7"/>
+<text x="1142.0" y="254" text-anchor="middle" fill="#405B76" font-family="Inter, Arial, sans-serif" font-weight="600" font-size="21" letter-spacing="0">VPC route</text>
+<g transform="translate(162 279) scale(0.91)">
+<rect x="-43" y="-40" width="86" height="80" fill="#5B7496" rx="16" stroke="none" stroke-width="1"/>
+<g fill="none" stroke="#FFFFFF" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.25">
+<rect x="-24" y="-19" width="48" height="38" rx="2"/><path d="M-24-6H24M-24 6H24M-11-19V-6M11-19V-6M0-6V6M-11 6V19M11 6V19"/>
+</g></g>
+<text x="162" y="361" text-anchor="middle" fill="#102947" font-family="Inter, Arial, sans-serif" font-weight="700" font-size="26" letter-spacing="0">Durham</text>
+<text x="162" y="393" text-anchor="middle" fill="#405B76" font-family="Inter, Arial, sans-serif" font-weight="450" font-size="21" letter-spacing="0">Branch SRX</text>
+<g transform="translate(553 279) scale(0.91)">
+<rect x="-43" y="-40" width="86" height="80" fill="#AF4815" rx="16" stroke="none" stroke-width="1"/>
+<g fill="none" stroke="#FFFFFF" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.25">
+<rect x="-24" y="-19" width="48" height="38" rx="2"/><path d="M-24-6H24M-24 6H24M-11-19V-6M11-19V-6M0-6V6M-11 6V19M11 6V19"/>
+</g></g>
+<text x="553" y="361" text-anchor="middle" fill="#102947" font-family="Inter, Arial, sans-serif" font-weight="700" font-size="26" letter-spacing="0">Charlotte HQ</text>
+<text x="553" y="393" text-anchor="middle" fill="#405B76" font-family="Inter, Arial, sans-serif" font-weight="450" font-size="21" letter-spacing="0">HQ-FW-01</text>
+<g transform="translate(946 279) scale(0.91)">
+<circle r="42" fill="#1257B9"/>
+<g fill="none" stroke="#FFFFFF" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.25">
+<path d="M-23 0H23M15-8 23 0 15 8M-15-8 -23 0 -15 8M0-23V23M-8-15 0-23 8-15M-8 15 0 23 8 15"/>
+</g></g>
+<text x="946" y="361" text-anchor="middle" fill="#102947" font-family="Inter, Arial, sans-serif" font-weight="700" font-size="26" letter-spacing="0">VPN gateway</text>
+<text x="946" y="393" text-anchor="middle" fill="#405B76" font-family="Inter, Arial, sans-serif" font-weight="450" font-size="21" letter-spacing="0">AWS side</text>
+<g transform="translate(1338 279) scale(0.91)">
+<rect x="-43" y="-40" width="86" height="80" fill="#102947" rx="16" stroke="none" stroke-width="1"/>
+<g fill="none" stroke="#FFFFFF" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.25">
+<rect x="-21" y="-20" width="42" height="16" rx="3"/><rect x="-21" y="4" width="42" height="16" rx="3"/><path d="M-14-12H-12M-14 12H-12M1-12H13M1 12H13"/>
+</g></g>
+<text x="1338" y="361" text-anchor="middle" fill="#102947" font-family="Inter, Arial, sans-serif" font-weight="700" font-size="26" letter-spacing="0">Inventory</text>
+<text x="1338" y="393" text-anchor="middle" fill="#405B76" font-family="Inter, Arial, sans-serif" font-weight="450" font-size="21" letter-spacing="0">Private EC2</text>
+<text x="51" y="476" text-anchor="start" fill="#102947" font-family="Inter, Arial, sans-serif" font-weight="700" font-size="25" letter-spacing="0">Pilot at HQ</text>
+<text x="315" y="476" text-anchor="start" fill="#405B76" font-family="Inter, Arial, sans-serif" font-weight="450" font-size="24" letter-spacing="0">Verify HTTPS, the item and the quantity from an approved Charlotte client.</text>
+<text x="51" y="528" text-anchor="start" fill="#102947" font-family="Inter, Arial, sans-serif" font-weight="700" font-size="25" letter-spacing="0">Extend to Durham</text>
+<text x="315" y="528" text-anchor="start" fill="#405B76" font-family="Inter, Arial, sans-serif" font-weight="450" font-size="24" letter-spacing="0">Repeat from the branch and match the request to the application log.</text>
+<rect x="0" y="568" width="1500" height="73" fill="#102947" rx="0" stroke="none" stroke-width="1"/>
+<text x="52" y="614" text-anchor="start" fill="#AED4FF" font-family="Inter, Arial, sans-serif" font-weight="700" font-size="18" letter-spacing="1.6">ACCEPTANCE TARGET</text>
+<text x="316" y="615" text-anchor="start" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-weight="650" font-size="26" letter-spacing="0">P-104    /    18 available</text>
+<text x="1447" y="615" text-anchor="end" fill="#D6E6FB" font-family="Inter, Arial, sans-serif" font-weight="500" font-size="21" letter-spacing="0">Sample data   ·   Pending validation</text>
+</svg>
